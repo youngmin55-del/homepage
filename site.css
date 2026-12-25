@@ -86,6 +86,8 @@ footer a:hover{color:var(--ink)}
 .faq{max-width:44em;padding:clamp(8px,3vw,44px) 0 72px}.faq section{margin-bottom:30px}.faq h2{margin-bottom:6px}.faq p{color:var(--sub);line-height:1.75}.faq a{color:var(--ink)}.faq a:hover{color:var(--sub)}
 .sv{max-width:42em;padding:0 0 100px}.sv h2{font-size:15px;font-weight:400;margin-bottom:12px}.sv a{border-bottom:1px solid #d5d5d5}.sv a:hover{border-color:var(--ink)}
 @media(max-width:480px){.news a{grid-template-columns:1fr;gap:0}}
+/* 양쪽정렬 */
+.txt .note,.post p,.about .t p,.faq p,.sv p,.in{text-align:justify;word-break:normal;overflow-wrap:break-word;text-wrap:pretty}
 /* 상하 간격 */
 body{line-height:1.65}.txt p{line-height:1.6}.txt .note{line-height:1.75;margin-top:22px}dl{line-height:1.55;margin-top:26px}.at dl{line-height:1.65}
 .about .t{line-height:1.9}.about .t p+p{margin-top:1.2em}.grid span{line-height:1.45;padding-top:8px}
