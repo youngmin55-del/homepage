@@ -85,3 +85,13 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 32px;pa
 footer a:hover{color:var(--ink)}
 .sv{max-width:42em;padding:0 0 100px}.sv h2{font-size:15px;font-weight:400;margin-bottom:12px}.sv a{border-bottom:1px solid #d5d5d5}.sv a:hover{border-color:var(--ink)}
 @media(max-width:480px){.news a{grid-template-columns:1fr;gap:0}}
+/* 상하 간격 */
+body{line-height:1.65}.txt p{line-height:1.6}.txt .note{line-height:1.75;margin-top:22px}dl{line-height:1.55;margin-top:26px}.at dl{line-height:1.65}
+.about .t{line-height:1.9}.about .t p+p{margin-top:1.2em}.grid span{line-height:1.45;padding-top:8px}
+@media(max-width:820px){.about{padding-bottom:40px;gap:32px}.sv{padding-bottom:64px}.grid{gap:22px 14px}.ppl{margin-top:40px}.at{margin-top:36px}}
+@media(max-width:480px){
+header{gap:0;padding-top:12px;padding-bottom:4px}header a{padding:6px 0}
+.pick{padding:6px 0 14px;gap:0}.pick div{gap:0 20px}.pick a,.pick button{padding:5px 0}
+.hero{height:calc(100svh - 205px)}.cap{padding:10px 0 28px;gap:0 32px}
+.work,.about,.news,.post{padding-top:8px}.txt .note{margin-top:14px}.work .ph{margin-top:18px}.news a{padding:7px 0}.post h1{margin-bottom:18px}
+}
