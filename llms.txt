@@ -40,6 +40,7 @@ MBC 생방송 오늘저녁, 전원속의 내집, 건축세계, 한국, 오늘, �
 
 ## 프로젝트
 
+- [공수해녀복지관 리모델링](https://www.archdls.com/haenyeo/): 부산 기장군 기장읍 복지관 리모델링
 - [대연동 의원](https://www.archdls.com/carrotbd/): 부산 남구 대연동 의원, 근린생활시설
 - [애몰6211](https://www.archdls.com/6211/): 부산 기장군 철마면 단독주택
 - [브니엘예술중 공간 재구조화](https://www.archdls.com/beniel/): 부산 금정구 구서동 학교 공간혁신 리모델링
