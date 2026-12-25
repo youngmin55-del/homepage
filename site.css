@@ -83,6 +83,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 32px;pa
 .news a{display:grid;grid-template-columns:7em minmax(0,1fr);gap:16px;padding:10px 0}.news a:hover{color:var(--sub)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 footer a:hover{color:var(--ink)}
+.faq{max-width:44em;padding:clamp(8px,3vw,44px) 0 72px}.faq section{margin-bottom:30px}.faq h2{margin-bottom:6px}.faq p{color:var(--sub);line-height:1.75}.faq a{color:var(--ink)}.faq a:hover{color:var(--sub)}
 .sv{max-width:42em;padding:0 0 100px}.sv h2{font-size:15px;font-weight:400;margin-bottom:12px}.sv a{border-bottom:1px solid #d5d5d5}.sv a:hover{border-color:var(--ink)}
 @media(max-width:480px){.news a{grid-template-columns:1fr;gap:0}}
 /* 상하 간격 */
