@@ -87,10 +87,10 @@ footer a:hover{color:var(--ink)}
 .sv{max-width:42em;padding:0 0 100px}.sv h2{font-size:15px;font-weight:400;margin-bottom:12px}.sv a{border-bottom:1px solid #d5d5d5}.sv a:hover{border-color:var(--ink)}
 @media(max-width:480px){.news a{grid-template-columns:1fr;gap:0}}
 /* 상담 */
-.hm{max-width:44em;padding:clamp(40px,7vw,96px) 0 72px}.hm h1{font-size:20px;margin-bottom:18px}.hm p{color:var(--sub);line-height:1.8}.hm dl{display:grid;grid-template-columns:9em 1fr;gap:10px 16px;margin:28px 0;line-height:1.7}.hm dd{color:var(--sub);margin:0}.hm a{color:var(--ink)}.hm a:hover{color:var(--sub)}
-.hero{height:calc(100svh - 246px)}main .cap{padding-bottom:10px}
-.ask{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 32px;padding:0 0 26px}.ask span{display:flex;gap:0 24px;flex-wrap:wrap}.ask a:hover{color:var(--sub)}.ask a.sub:hover{color:var(--ink)}
-.ct{max-width:44em;padding:clamp(8px,3vw,44px) 0 72px}.ct h1{font-size:20px;margin-bottom:22px}.ct h2{font-size:15px;margin-bottom:8px}.ct section{margin-bottom:40px}.ct .big{font-size:20px;display:flex;gap:4px 32px;flex-wrap:wrap;margin-bottom:12px}.ct .sub a{color:var(--ink);border-bottom:1px solid #d5d5d5}.ct dl{display:grid;grid-template-columns:9em 1fr;gap:8px 16px;margin-top:0;line-height:1.7}.ct dt{color:var(--ink)}.ct dd{color:var(--sub);margin:0}.in a{color:var(--ink)}
+
+
+
+.ct{max-width:44em;padding:clamp(8px,3vw,44px) 0 72px}.ct h1{font-size:20px;margin-bottom:22px}.ct h2{font-size:15px;margin-bottom:8px}.ct section{margin-bottom:40px}.ct .big{font-size:20px;display:flex;gap:4px 32px;flex-wrap:wrap;margin-bottom:12px}.ct .sub a{color:var(--ink);border-bottom:1px solid #d5d5d5}.ct dl{display:grid;grid-template-columns:9em 1fr;gap:8px 16px;margin-top:0;line-height:1.7}.ct dt{color:var(--ink)}.ct dd{color:var(--sub);margin:0}
 /* 영상 */
 .yt{display:block;position:relative;aspect-ratio:16/9;margin-top:24px;background:#eee}.yt img,.yt iframe,.post .yt img{position:absolute;inset:0;width:100%;height:100%;max-height:none;margin:0;object-fit:cover;border:0}.yt svg{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px}
 /* 양쪽정렬 */
@@ -102,6 +102,6 @@ body{line-height:1.65}.txt p{line-height:1.6}.txt .note{line-height:1.75;margin-
 @media(max-width:480px){
 header{gap:0;padding-top:12px;padding-bottom:4px}header a{padding:6px 0}
 .pick{padding:6px 0 14px;gap:0}.pick div{gap:0 20px}.pick a,.pick button{padding:5px 0}
-.hero{height:calc(100svh - 285px)}.cap{padding-bottom:12px!important}.ask{padding-bottom:22px}.ct dl{grid-template-columns:7.5em 1fr}.hm dl{grid-template-columns:1fr;gap:0}.hm dd{margin-bottom:12px}.cap{padding:10px 0 28px;gap:0 32px}
+.hero{height:calc(100svh - 205px)}.ct dl{grid-template-columns:7.5em 1fr}.cap{padding:10px 0 28px;gap:0 32px}
 .work,.about,.news,.post{padding-top:8px}.txt .note{margin-top:14px}.work .ph{margin-top:18px}.news a{padding:7px 0}.post h1{margin-bottom:18px}
 }
