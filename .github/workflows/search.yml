@@ -1,0 +1,24 @@
+name: 검색 점검
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: 게시가 끝날 때까지 기다림
+        if: github.event_name == 'push'
+        run: sleep 120
+      - name: 바뀐 페이지를 검색엔진에 알림
+        if: github.event_name == 'push'
+        continue-on-error: true
+        run: python3 tools/indexnow.py "${{ github.event.before }}"
+      - name: 전체 페이지 점검
+        run: python3 tools/check.py --live
