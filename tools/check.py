@@ -6,6 +6,8 @@ from urllib.parse import unquote,quote
 B='https://www.archdls.com/';FIX='--fix' in sys.argv;LIVE='--live' in sys.argv
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 E,W=[],[];pages={};red=set()
+if FIX:
+    sys.path.insert(0,'tools');sys.dont_write_bytecode=True;import link;link.run()
 for r,ds,fs in os.walk('.'):
     ds[:]=[d for d in ds if d not in('.git','.github','tools')]
     if 'index.html' in fs:
